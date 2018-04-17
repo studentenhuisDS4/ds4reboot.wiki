@@ -6,5 +6,5 @@
 * Django basic, tutorial ([Django](https://docs.djangoproject.com/en/2.0/intro))
 
 ## Other wiki pages
-[Pycharm tricks](https://github.com/studentenhuisDS4/ds4reboot/wiki/Home)
-[Extra](https://github.com/studentenhuisDS4/ds4reboot/wiki/Home)
+* [Pycharm tricks](https://github.com/studentenhuisDS4/ds4reboot/wiki/Pycharm-tips-'n-tricks)
+* [Specific links](https://github.com/studentenhuisDS4/ds4reboot/wiki/Specific-links-&-description)
