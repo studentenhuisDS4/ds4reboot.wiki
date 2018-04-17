@@ -1,4 +1,8 @@
-# Shortcuts
+### Welcome to the ds4reboot wiki - Pycharm Shortcuts!
+
+## Other wiki pages
+* [Home](https://github.com/studentenhuisDS4/ds4reboot/wiki/Home)
+* [Specific links](https://github.com/studentenhuisDS4/ds4reboot/wiki/Specific-links-&-description)
 
 ### General
 * Auto-import library:
