@@ -1,4 +1,4 @@
-# Welcome to the ds4reboot wiki - Home!
+### Welcome to the ds4reboot wiki - Home!
 
 ## Other wiki pages
 * [Pycharm tricks](https://github.com/studentenhuisDS4/ds4reboot/wiki/Pycharm-tips-'n-tricks)
