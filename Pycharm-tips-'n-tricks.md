@@ -1,6 +1,3 @@
-Pycharm Shortcuts
-* [Go Back](https://github.com/studentenhuisDS4/ds4reboot/wiki/Home)
-
 ### General
 * Auto-import library:
 > Alt+Enter ([Source](https://confluence.jetbrains.com/display/PYH/Auto-import))
