@@ -1,4 +1,4 @@
-Welcome to the ds4reboot wiki!
+These links were found to be handy during problems encountered with any project-related issue, warning, error which can be prevented in future. Since URL's can break, nothing will keep working forever.
 
 ### Django with python ([docs](https://www.djangoproject.com/start/)):
 * Django template language
