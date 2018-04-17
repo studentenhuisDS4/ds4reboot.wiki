@@ -3,7 +3,7 @@ Welcome to the ds4reboot wiki!
 ### Django with python ([docs](https://www.djangoproject.com/start/)):
 * Django template language
 ([docs](https://docs.djangoproject.com/en/2.0/ref/templates/builtins/#if))
-* Django warning string-referenced url [link](https://stackoverflow.com/questions/34096424/django-support-for-string-view-arguments-to-url-is-deprecated-and-will-be-rem)
+* Django warning string-referenced url ([link](https://stackoverflow.com/questions/34096424/django-support-for-string-view-arguments-to-url-is-deprecated-and-will-be-rem))
 
 UIkit tabs with switcher:
 * [docs](https://getuikit.com/v2/docs/switcher.html)
