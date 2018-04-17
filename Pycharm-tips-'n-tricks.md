@@ -3,8 +3,7 @@ Shortcuts
 - Auto-import library:
 
 Alt+Enter ([Source](https://confluence.jetbrains.com/display/PYH/Auto-import))
-- Refactor things:
-
+- Refactor things
 ([Source](https://www.jetbrains.com/help/pycharm/refactoring-shortcuts.html))
 
 Like
