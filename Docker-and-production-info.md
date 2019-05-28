@@ -208,3 +208,32 @@ SECRET_KEY = "*****"
 DEBUG = False
 
 ALLOWED_HOSTS = ['*****', 'localhost']
+
+**Webdav client**
+<pre>
+version: '3.7'
+services:
+    webdav:
+        image: efrecon/webdav-client:latest
+        container_name: 
+            webdav-client
+        devices:
+            - /dev/fuse
+        cap_add:
+            - SYS_ADMIN
+        security_opt:
+            - apparmor:unconfined
+        environment:
+            WEBDRIVE_USERNAME:      ******
+            WEBDRIVE_PASSWORD:      ******
+            WEBDRIVE_URL:           ******
+            DAVFS2_ASK_AUTH:        0
+        volumes:
+            - /mnt/tmp:/mnt/webdrive:rshared
+        networks:
+          docker_back:
+            ipv4_address: 172.22.0.5
+networks:
+    docker_back:
+        external: true
+</pre>
