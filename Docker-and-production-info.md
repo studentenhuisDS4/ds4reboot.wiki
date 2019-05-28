@@ -193,6 +193,7 @@ docker-compose exec nginx nginx -s reload
 </pre>
 
 **secret_settings.py (DUMMY)**
+<pre>
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.postgresql_psycopg2',
@@ -208,6 +209,7 @@ SECRET_KEY = "*****"
 DEBUG = False
 
 ALLOWED_HOSTS = ['*****', 'localhost']
+</pre>
 
 **Webdav client**
 <pre>
