@@ -32,6 +32,7 @@ COPY ./secret_settings.py /srv/ds4reboot/ds4reboot/secret_settings.py
 
 ** docker-compose.yml **
 
+<pre>
 version: '3.7'
 services:
   nginx: 
@@ -109,3 +110,5 @@ networks:
     ipam:
       config:
         - subnet: 172.22.0.0/24
+
+</pre>
