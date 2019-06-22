@@ -4,8 +4,8 @@ import requests
 
 URL = 'https://ds4.nl/user/login/'
 URL2 = 'https://ds4.nl/eetlijst/'
-EMAIL = 'david'
-PASSWORD = 'Davido'
+EMAIL = '*'
+PASSWORD = '**'
 
 session = requests.session()
 
